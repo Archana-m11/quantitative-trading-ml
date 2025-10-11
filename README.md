@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # CS229 Project Report
 
 This repository provides the code to replicate the cs229 report "Quantitative Trading with Machine Learning" by René M. Glawion (rglawion@stanford.edu).
@@ -26,3 +27,7 @@ We already provide all data as excel files where applicable, and for larger file
 ## Results
 
 We also provide all results used in the analysis in the results folder.
+=======
+# quantitative-trading-ml
+Replication and analysis of quantitative trading using Machine Learning models (Elastic Net, Decision Trees, XGBoost, LightGBM) on VW stock and supply chain data.
+>>>>>>> 722285b1d75303a32eccd42ffd83196e37649aa6
