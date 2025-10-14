@@ -6,7 +6,7 @@ ________________________________________
 ⚙️ Installation and Setup
 To run this project on your local system:
 1.	Clone the repository
-2.	git clone https://github.com/your-username/quantitative-trading-ml.git
+2.	git clone https://github.com/Archana-m11/quantitative-trading-ml.git
 3.	cd quantitative-trading-ml
 4.	Create and activate a virtual environment (optional but recommended)
 5.	python -m venv venv
