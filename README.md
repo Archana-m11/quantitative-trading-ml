@@ -17,14 +17,17 @@ To run this project on your local system:
 10.	Run the notebook
 11.	jupyter notebook quantitative_trading.ipynb
 ________________________________________
-🤖 Models Used
+🤖 Models Used 
+
 Model	Description
+
 ElasticNet Regression	Combines L1 (Lasso) and L2 (Ridge) regularization to reduce overfitting and handle correlated features.
 Decision Tree Regressor	Splits data into smaller subsets to learn patterns in a non-linear fashion.
 XGBoost Regressor	Boosted tree algorithm optimized for speed and accuracy, effective for tabular financial data.
 LightGBM Regressor	Gradient boosting framework using tree-based learning, faster and memory-efficient.
 ________________________________________
 📈 Results & Insights
+
 •	Models were trained and tested on Volkswagen AG and its supplier data.
 •	XGBoost and LightGBM achieved the best performance in predicting daily stock trends.
 •	The system shows potential for short-term trend forecasting with further tuning and feature engineering.
