@@ -1,4 +1,5 @@
 Project Overview
+
 This project aims to develop a quantitative trading system that predicts Volkswagen stock price movements using multiple machine learning algorithms. The goal is to enable data-driven trading decisions rather than manual or emotion-based ones.
 The system processes historical stock data, merges relevant macroeconomic indicators, and applies various regression models to forecast future price trends.
 ________________________________________
